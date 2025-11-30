@@ -1,0 +1,236 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+
+header {
+  background-color: whitesmoke;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 12px;
+}
+
+header .navbar {
+  padding: -5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navbar a.hh {
+  margin-right: 360px;
+  font-weight: 600;
+  font-size: 30px;
+  color: black;
+}
+
+.tt {
+  color: #777;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  border-style: none;
+}
+
+.navbar a:hover {
+  color: gray;
+  cursor: pointer;
+}
+
+.navbar .logo {
+  width: auto;
+  height: 80px;
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.hero-section {
+  background: url('apartment.jps.jpg') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  justify-content: center;
+  font-size: 35px;
+  height: 100vh;
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+
+.hero-section .content {
+  bottom: -1px;
+  color: white;
+}
+
+.btn2 {
+  background-color: white;
+  color: black;
+  text-decoration: none;
+  border: solid white;
+  padding: 13px;
+  font-size: 18px;
+  border-radius: 18px;
+} 
+
+.btn2:hover {
+  border: #777;
+  background-color: gray;
+  color: white;
+  cursor: pointer;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  flex-wrap: wrap;
+  gap: 17px;
+  padding: 35px 15px;
+}
+
+
+.card {
+  width: 400px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card-content h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 16px;
+  color: #777;
+  line-height: 1.2;
+}
+
+.card-content .btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.locx {
+  margin-top: 11%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5em;
+
+}
+
+.loc-box {
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 5em;
+}
+
+.ploc {
+
+  font-size: 17px;
+
+}
+
+iframe {
+  border-radius: 20px;
+}
+
+.page {
+  margin-left: 35%;
+  margin-top: 11%;
+  display: fixed;
+  justify-content: center;
+  align-items: center;
+}
+.form-box {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+}
+
+.form-header h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 36px;
+}
+
+.form-header p {
+  text-align: center;
+  margin-bottom: 26px;
+  color: #777;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: gray;
+  color: white;
+  cursor: pointer;
+}
+
+.footer {
+  margin-top: 50px;
+  width: 100%;
+  padding: 20px;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
